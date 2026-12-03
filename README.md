@@ -111,21 +111,21 @@
 ## 📊 Активность
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=gnutov95&show_icons=true&theme=github_dark&hide_border=true&locale=ru" width="49%" alt="Статистика GitHub"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gnutov95&layout=compact&theme=github_dark&hide_border=true&locale=ru" width="44%" alt="Языки программирования"/>
+<img src="./assets/generated/stats.svg" width="49%" alt="Статистика GitHub"/>
+<img src="./assets/generated/languages.svg" width="44%" alt="Языки программирования"/>
 <br/>
 <img src="https://streak-stats.demolab.com?user=gnutov95&theme=github-dark-blue&hide_border=true&locale=ru" width="75%" alt="Серия вкладов"/>
 <br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gnutov95&theme=github-compact&hide_border=true&color=22d3ee&line=22d3ee&point=ffffff&custom_title=GitHub%20Activity" width="100%" alt="График активности"/>
+<img src="./assets/generated/activity.svg" width="100%" alt="График активности"/>
 </div>
 
 ### 🐍 Анимация вкладов
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gnutov95/gnutov95/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gnutov95/gnutov95/output/github-contribution-grid-snake.svg"/>
-  <img alt="Анимация вкладов GitHub" src="https://raw.githubusercontent.com/gnutov95/gnutov95/output/github-contribution-grid-snake.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/generated/snake.svg"/>
+  <img alt="Анимация вкладов GitHub" src="./assets/generated/snake.svg"/>
 </picture>
 </div>
 
