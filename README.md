@@ -119,7 +119,15 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=gnutov95&theme=github-compact&hide_border=true&color=22d3ee&line=22d3ee&point=ffffff&custom_title=GitHub%20Activity" width="100%" alt="График активности"/>
 </div>
 
-<!-- SNAKE_SECTION -->
+### 🐍 Анимация вкладов
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gnutov95/gnutov95/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gnutov95/gnutov95/output/github-contribution-grid-snake.svg"/>
+  <img alt="Анимация вкладов GitHub" src="https://raw.githubusercontent.com/gnutov95/gnutov95/output/github-contribution-grid-snake.svg"/>
+</picture>
+</div>
 
 ---
 
